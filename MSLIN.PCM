@@ -1,0 +1,12 @@
+C     @(#)mslin.pcom    5.1  12/10/92  /range/tacts5/incl/s.mslin.pcom          
+      REAL    ACCMT, AMACHL,  DCML,   DCMT, PKCHK, POSML, POSMT, VELML,         
+     1        VELMT,   XMSL                                                     
+      INTEGER IDTHP,  IDTHS, IDTHT, ILNHRM, ITARGM                              
+      COMMON /MSLIN/ ACCMT(3,MXISLT),  AMACHL(MXISLT),  DCML(9,MXISLT),         
+     1                DCMT(9,MXISLT),   PKCHK(MXISLT), POSML(3,MXISLT),         
+     2               POSMT(3,MXISLT), VELML(3,MXISLT), VELMT(3,MXISLT),         
+     3           XMSL(MXMSLI,MXISLT),   IDTHP(MXISLT),   IDTHS(MXISLT),         
+     4                 IDTHT(MXISLT),  ILNHRM(MXISLT),  ITARGM(MXISLT)          
+      INTEGER IXMSL(MXMSLI,MXISLT)                                              
+      LOGICAL LXMSL(MXMSLI,MXISLT)                                              
+      EQUIVALENCE (XMSL(1,1), IXMSL(1,1), LXMSL(1,1))                           

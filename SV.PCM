@@ -1,0 +1,5 @@
+C     @(#)sv.pcom       5.1  12/10/92  /range/tacts5/incl/s.sv.pcom             
+      REAL     REENT                                                            
+      INTEGER IREENT                                                            
+      LOGICAL LREENT                                                            
+      COMMON /SV/ REENT(MXIRR), IREENT(MXIRI), LREENT(MXIRL)                    

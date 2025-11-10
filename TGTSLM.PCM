@@ -1,0 +1,14 @@
+C     @(#)tgtslm.pcom   5.1  12/10/92  /range/tacts5/incl/s.tgtslm.pcom         
+C***********************************************************************        
+C    MISSILE COMMON TGTSLM DICTIONARY                                           
+C                                                                               
+C  NAME       TYPE     UNITS       DEFINITION                                   
+C  ----       ----     -----       -------------------------------------        
+C ITLSTM     INTEGER     -         EVENT TARGET INDEX LIST CREATED FROM         
+C                                  ITGSRT FOR A PARTICULAR EVENT                
+C NMSELM     INTEGER     -         TOTAL NUMBER OF TARGETS SELECTED             
+C                                  FOR A PARTICULIAR WEAPON                     
+C***********************************************************************        
+      INTEGER ITLSTM, NMSELM                                                    
+C                                                                               
+      COMMON /TGTSLM/ ITLSTM(MXISLT,MXTGSL), NMSELM(MXISLT)                     

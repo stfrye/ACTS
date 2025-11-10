@@ -1,0 +1,526 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+// Generated Help ID header file
+#define APSTUDIO_HIDDEN_SYMBOLS
+#include "resource.hm"
+#undef APSTUDIO_HIDDEN_SYMBOLS
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE MOVEABLE PURE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE MOVEABLE PURE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE MOVEABLE PURE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\dtdi.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\dtdi.ico"
+IDI_ICON_UP_ARROW       ICON    DISCARDABLE     "res\\icon_bla.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOG DISCARDABLE  0, 0, 235, 242
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About DTDI"
+FONT 8, "MS Sans Serif"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,21,20
+    LTEXT           "DTDI",IDC_STATIC,43,15,119,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2000",IDC_STATIC,43,187,119,8
+    DEFPUSHBUTTON   "OK",IDOK,84,210,50,14,WS_GROUP
+    EDITTEXT        IDC_VERSION,46,47,94,12,ES_MULTILINE | ES_READONLY | NOT 
+                    WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_APPNAME,46,31,168,12,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_COMPANY,46,62,106,12,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_ADDRESS,46,77,106,12,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_CITY,46,90,106,12,ES_MULTILINE | ES_READONLY | NOT 
+                    WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_ZIPCODE,46,106,106,12,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_PHONE,46,122,106,12,ES_MULTILINE | ES_READONLY | NOT 
+                    WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_WEBSITE,46,135,106,12,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_AUTHOR,48,162,170,12,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+END
+
+IDD_UNLOAD_DATA DIALOG DISCARDABLE  10, 0, 93, 84
+STYLE DS_MODALFRAME | DS_SETFOREGROUND | DS_CENTER | WS_VISIBLE | WS_CAPTION
+CAPTION "Unloading Data"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "Animate1",IDC_ANIMATE1,"SysAnimate32",WS_BORDER | 
+                    WS_TABSTOP,7,7,79,70
+END
+
+IDD_CLEARING_DATA DIALOG DISCARDABLE  10, 0, 296, 85
+STYLE DS_MODALFRAME | DS_SETFOREGROUND | DS_CENTER | WS_VISIBLE | WS_CAPTION
+CAPTION "Clearing Data"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "Animate1",IDC_ANIMATE1,"SysAnimate32",ACS_CENTER | 
+                    WS_BORDER,7,7,282,71
+END
+
+#if defined(APSTUDIO_INVOKED) || !defined(_JORDAN)
+IDD_OPTIONS_DIALOG DIALOGEX 0, 0, 226, 164
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Download Options"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,169,7,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,169,24,50,14
+    CONTROL         "Select Mission Data File",IDC_MSNFILE,"Button",
+                    BS_AUTOCHECKBOX | BS_PUSHLIKE,17,17,110,23,
+                    WS_EX_CLIENTEDGE
+    CONTROL         "Resim All Weapons",IDC_ResimAll,"Button",
+                    BS_AUTOCHECKBOX | BS_PUSHLIKE,17,50,110,23,
+                    WS_EX_CLIENTEDGE
+    CONTROL         "Resim Missed Weapons",IDC_ResimMiss,"Button",
+                    BS_AUTOCHECKBOX | BS_PUSHLIKE,17,82,110,23,
+                    WS_EX_CLIENTEDGE
+    CONTROL         "No Resim Weapons",IDC_NoResim,"Button",BS_AUTOCHECKBOX | 
+                    BS_PUSHLIKE,17,114,110,23,WS_EX_CLIENTEDGE
+END
+#endif
+
+IDD_MERGE_PROGRESS DIALOG DISCARDABLE  0, 0, 310, 95
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION
+CAPTION "Merging Data"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "Progress1",IDC_MERGEPROGRESS,"msctls_progress32",
+                    PBS_SMOOTH | WS_BORDER,13,17,283,28
+    EDITTEXT        IDC_ProgressPercent,105,56,75,24,ES_CENTER | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+END
+
+IDD_SELECTSIZE DIALOG DISCARDABLE  0, 0, 186, 74
+STYLE WS_POPUP | WS_CAPTION
+CAPTION "Select File Size"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "Cancel",IDCANCEL,129,7,50,14
+    COMBOBOX        IDC_SIZECOMBO,13,7,74,60,CBS_DROPDOWN | WS_VSCROLL
+END
+
+IDD_CREATING_FILE DIALOG DISCARDABLE  10, 0, 239, 90
+STYLE DS_MODALFRAME | DS_SETFOREGROUND | WS_VISIBLE | WS_CAPTION
+CAPTION "Creating DTD File"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "Animate1",IDC_ANIMATE1,"SysAnimate32",ACS_CENTER | 
+                    WS_BORDER,7,7,225,76
+END
+
+IDD_SELECTTIME DIALOG DISCARDABLE  0, 0, 270, 165
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION
+CAPTION "Select Mission Times"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,213,7,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,213,24,50,14
+    LTEXT           "Data Start",IDC_STATIC,7,15,53,11
+    LTEXT           "Data End",IDC_STATIC,7,32,53,11
+    LTEXT           "Mission Start",IDC_STATIC,7,49,53,11
+    LTEXT           "Mission End",IDC_STATIC,7,66,53,11
+    EDITTEXT        IDC_DATA_START_TIME,89,14,83,15,ES_AUTOHSCROLL | 
+                    ES_READONLY | NOT WS_TABSTOP
+    EDITTEXT        IDC_DATA_END_TIME,89,30,83,15,ES_AUTOHSCROLL | 
+                    ES_READONLY | NOT WS_TABSTOP
+    EDITTEXT        IDC_MSN_START_TIME,89,46,83,15,ES_AUTOHSCROLL
+    EDITTEXT        IDC_MSN_END_TIME,89,62,83,15,ES_AUTOHSCROLL
+    LTEXT           "Maximum mission length is three hours. Please enter start and end times.",
+                    IDC_STATIC,63,108,162,38
+    LTEXT           "Mission Length",IDC_STATIC,7,84,53,11
+    EDITTEXT        IDC_MSNLEN,89,78,83,15,ES_AUTOHSCROLL | ES_READONLY | 
+                    NOT WS_TABSTOP
+END
+
+IDD_DTDI_DIALOG DIALOGEX 0, 0, 632, 238
+STYLE DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | 
+    WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "DTD Interface"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "Unload",IDC_UNLOAD_1,37,121,50,14
+    PUSHBUTTON      "Clear",IDC_CLEAR_1,99,121,50,14
+    GROUPBOX        "DTD Slot 1",IDC_STATIC,24,20,139,143
+    PUSHBUTTON      "Unload",IDC_UNLOAD_2,187,121,50,14
+    PUSHBUTTON      "Clear",IDC_CLEAR_2,247,121,50,14
+    GROUPBOX        "DTD Slot 2",IDC_STATIC,173,20,139,143
+    PUSHBUTTON      "Unload",IDC_UNLOAD_3,335,121,50,14
+    PUSHBUTTON      "Clear",IDC_CLEAR_3,395,121,50,14
+    GROUPBOX        "DTD Slot 3",IDC_STATIC,321,20,139,143
+    PUSHBUTTON      "Unload",IDC_UNLOAD_4,485,121,50,14
+    PUSHBUTTON      "Clear",IDC_CLEAR_4,543,121,50,14
+    GROUPBOX        "DTD Slot 4",IDC_STATIC,472,20,139,143
+    PUSHBUTTON      "Clear All Slots",IDC_CLEAR_ALL_SLOTS,185,186,63,14
+    PUSHBUTTON      "Unload All Slots",IDC_UNLOAD_ALL_SLOTS,86,186,63,14
+    PUSHBUTTON      "Merge Data Files",IDC_MERGE_FILES,284,186,63,14,NOT 
+                    WS_TABSTOP,0,HIDC_MERGE_FILES
+    EDITTEXT        IDC_StatusMsg1,35,34,115,36,ES_MULTILINE | 
+                    ES_AUTOVSCROLL | ES_READONLY | NOT WS_TABSTOP,0,
+                    HIDC_StatusMsg1
+    EDITTEXT        IDC_StatusMsg2,184,34,115,36,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_TABSTOP,0,HIDC_StatusMsg2
+    EDITTEXT        IDC_StatusMsg3,333,34,115,36,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_TABSTOP,0,HIDC_StatusMsg3
+    EDITTEXT        IDC_StatusMsg4,482,34,115,36,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_TABSTOP,0,HIDC_StatusMsg4
+    PUSHBUTTON      "Refresh View",IDC_REFRESH,383,186,63,14,NOT WS_TABSTOP,
+                    0,HIDC_REFRESH
+    PUSHBUTTON      "Options",IDC_OPTIONS,482,186,63,14,NOT WS_TABSTOP
+    PUSHBUTTON      "Create",IDC_CREATE_1,37,141,50,14
+    PUSHBUTTON      "Create",IDC_CREATE_2,188,141,50,14
+    PUSHBUTTON      "Create",IDC_CREATE_3,335,140,50,14
+    PUSHBUTTON      "Create",IDC_CREATE_4,486,141,50,14
+    LISTBOX         IDC_LIST1,35,76,115,36,NOT LBS_NOTIFY | 
+                    LBS_NOINTEGRALHEIGHT | LBS_NODATA | LBS_NOSEL | 
+                    WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_LIST2,184,76,115,36,NOT LBS_NOTIFY | 
+                    LBS_NOINTEGRALHEIGHT | LBS_NOSEL | WS_VSCROLL | 
+                    WS_TABSTOP
+    LISTBOX         IDC_LIST3,333,76,115,36,NOT LBS_NOTIFY | 
+                    LBS_NOINTEGRALHEIGHT | LBS_NOSEL | WS_VSCROLL | 
+                    WS_TABSTOP
+    LISTBOX         IDC_LIST4,482,76,115,36,NOT LBS_NOTIFY | 
+                    LBS_NOINTEGRALHEIGHT | LBS_NOSEL | WS_VSCROLL | 
+                    WS_TABSTOP
+END
+
+IDD_DTDI_DIALOG$(_POLYGONE)$(_POLYGONE) DIALOGEX 0, 0, 632, 238
+STYLE DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | 
+    WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "DTD Interface"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    PUSHBUTTON      "Unload",IDC_UNLOAD_1,37,121,50,14
+    PUSHBUTTON      "Clear",IDC_CLEAR_1,99,121,50,14
+    GROUPBOX        "DTD Slot 1",IDC_STATIC,24,20,139,143
+    PUSHBUTTON      "Unload",IDC_UNLOAD_2,187,121,50,14
+    PUSHBUTTON      "Clear",IDC_CLEAR_2,247,121,50,14
+    GROUPBOX        "DTD Slot 2",IDC_STATIC,173,20,139,143
+    PUSHBUTTON      "Unload",IDC_UNLOAD_3,335,121,50,14
+    PUSHBUTTON      "Clear",IDC_CLEAR_3,395,121,50,14
+    GROUPBOX        "DTD Slot 3",IDC_STATIC,321,20,139,143
+    PUSHBUTTON      "Unload",IDC_UNLOAD_4,485,121,50,14
+    PUSHBUTTON      "Clear",IDC_CLEAR_4,543,121,50,14
+    GROUPBOX        "DTD Slot 4",IDC_STATIC,472,20,139,143
+    PUSHBUTTON      "Clear All Slots",IDC_CLEAR_ALL_SLOTS,212,186,84,14
+    PUSHBUTTON      "Unload All Slots",IDC_UNLOAD_ALL_SLOTS,114,186,84,14
+    PUSHBUTTON      "Merge Data Files",IDC_MERGE_FILES,310,186,84,14,NOT 
+                    WS_TABSTOP,0,HIDC_MERGE_FILES
+    EDITTEXT        IDC_StatusMsg1,35,34,115,36,ES_MULTILINE | 
+                    ES_AUTOVSCROLL | ES_READONLY | NOT WS_TABSTOP,0,
+                    HIDC_StatusMsg1
+    EDITTEXT        IDC_StatusMsg2,184,34,115,36,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_TABSTOP,0,HIDC_StatusMsg2
+    EDITTEXT        IDC_StatusMsg3,333,34,115,36,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_TABSTOP,0,HIDC_StatusMsg3
+    EDITTEXT        IDC_StatusMsg4,482,34,115,36,ES_MULTILINE | ES_READONLY | 
+                    NOT WS_TABSTOP,0,HIDC_StatusMsg4
+    PUSHBUTTON      "Refresh View",IDC_REFRESH,408,186,84,14,NOT WS_TABSTOP,
+                    0,HIDC_REFRESH
+    PUSHBUTTON      "Options",IDC_OPTIONS,506,186,84,14,NOT WS_TABSTOP
+    PUSHBUTTON      "Create",IDC_CREATE_1,37,141,50,14
+    PUSHBUTTON      "Create",IDC_CREATE_2,188,141,50,14
+    PUSHBUTTON      "Create",IDC_CREATE_3,335,140,50,14
+    PUSHBUTTON      "Create",IDC_CREATE_4,486,141,50,14
+    LISTBOX         IDC_LIST1,35,76,115,36,NOT LBS_NOTIFY | 
+                    LBS_NOINTEGRALHEIGHT | LBS_NODATA | LBS_NOSEL | 
+                    WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_LIST2,184,76,115,36,NOT LBS_NOTIFY | 
+                    LBS_NOINTEGRALHEIGHT | LBS_NOSEL | WS_VSCROLL | 
+                    WS_TABSTOP
+    LISTBOX         IDC_LIST3,333,76,115,36,NOT LBS_NOTIFY | 
+                    LBS_NOINTEGRALHEIGHT | LBS_NOSEL | WS_VSCROLL | 
+                    WS_TABSTOP
+    LISTBOX         IDC_LIST4,482,76,115,36,NOT LBS_NOTIFY | 
+                    LBS_NOINTEGRALHEIGHT | LBS_NOSEL | WS_VSCROLL | 
+                    WS_TABSTOP
+    PUSHBUTTON      "Unload Threat Data",IDC_UNLOAD_POLYGONE,16,186,84,14,
+                    NOT WS_TABSTOP
+END
+
+#if defined(APSTUDIO_INVOKED) || defined(_JORDAN)
+#if defined(APSTUDIO_INVOKED)
+IDD_OPTIONS_DIALOG$(_JORDAN) DIALOGEX 0, 0, 226, 164
+#else
+IDD_OPTIONS_DIALOG DIALOGEX 0, 0, 226, 164
+#endif
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Download Options"
+FONT 8, "MS Sans Serif", 0, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,169,7,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,169,24,50,14
+    CONTROL         "Select Mission Data File",IDC_MSNFILE,"Button",
+                    BS_AUTOCHECKBOX | BS_PUSHLIKE,17,17,110,23,
+                    WS_EX_CLIENTEDGE
+    CONTROL         "Resim All Weapons",IDC_ResimAll,"Button",
+                    BS_AUTOCHECKBOX | BS_PUSHLIKE | WS_DISABLED,17,50,110,23,
+                    WS_EX_CLIENTEDGE
+    CONTROL         "Resim Missed Weapons",IDC_ResimMiss,"Button",
+                    BS_AUTOCHECKBOX | BS_PUSHLIKE | WS_DISABLED,17,82,110,23,
+                    WS_EX_CLIENTEDGE
+    CONTROL         "No Resim Weapons",IDC_NoResim,"Button",BS_AUTOCHECKBOX | 
+                    BS_PUSHLIKE,17,114,110,23,WS_EX_CLIENTEDGE
+END
+#endif
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO MOVEABLE PURE 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 235
+    END
+
+    IDD_UNLOAD_DATA, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 86
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 77
+    END
+
+    IDD_CLEARING_DATA, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 289
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 78
+    END
+
+    IDD_OPTIONS_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 219
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 157
+    END
+
+    IDD_MERGE_PROGRESS, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 303
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 88
+    END
+
+    IDD_SELECTSIZE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 179
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 67
+    END
+
+    IDD_CREATING_FILE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 232
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 83
+    END
+
+    IDD_SELECTTIME, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 263
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 158
+    END
+
+    IDD_DTDI_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 625
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 230
+    END
+
+    "IDD_OPTIONS_DIALOG$(_JORDAN)", DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 219
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 157
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AVI
+//
+
+IDR_AVI1                AVI     MOVEABLE PURE   "res\\DOWNLOAD.AVI"
+IDR_AVI2                AVI     MOVEABLE PURE   "res\\FILEDELR.AVI"
+IDR_AVI3                AVI     MOVEABLE PURE   "RES\\Build.avi"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_SELECTSIZE DLGINIT
+BEGIN
+    IDC_SIZECOMBO, 0x403, 3, 0
+0x3031, "\000" 
+    IDC_SIZECOMBO, 0x403, 3, 0
+0x3032, "\000" 
+    IDC_SIZECOMBO, 0x403, 3, 0
+0x3033, "\000" 
+    IDC_SIZECOMBO, 0x403, 3, 0
+0x3034, "\000" 
+    IDC_SIZECOMBO, 0x403, 3, 0
+0x3035, "\000" 
+    IDC_SIZECOMBO, 0x403, 3, 0
+0x3036, "\000" 
+    IDC_SIZECOMBO, 0x403, 3, 0
+0x3037, "\000" 
+    IDC_SIZECOMBO, 0x403, 3, 0
+0x3038, "\000" 
+    IDC_SIZECOMBO, 0x403, 3, 0
+0x3039, "\000" 
+    IDC_SIZECOMBO, 0x403, 4, 0
+0x3031, 0x0030, 
+    IDC_SIZECOMBO, 0x403, 4, 0
+0x3131, 0x0030, 
+    IDC_SIZECOMBO, 0x403, 4, 0
+0x3231, 0x0030, 
+    IDC_SIZECOMBO, 0x403, 4, 0
+0x3331, 0x0030, 
+    IDC_SIZECOMBO, 0x403, 4, 0
+0x3431, 0x0030, 
+    IDC_SIZECOMBO, 0x403, 4, 0
+0x3531, 0x0030, 
+    IDC_SIZECOMBO, 0x403, 4, 0
+0x3631, 0x0030, 
+    IDC_SIZECOMBO, 0x403, 4, 0
+0x3731, 0x0030, 
+    IDC_SIZECOMBO, 0x403, 4, 0
+0x3831, 0x0030, 
+    IDC_SIZECOMBO, 0x403, 4, 0
+0x3931, 0x0030, 
+    IDC_SIZECOMBO, 0x403, 4, 0
+0x3032, 0x0030, 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDS_ABOUTBOX            "&About dtdi..."
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\dtdi.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

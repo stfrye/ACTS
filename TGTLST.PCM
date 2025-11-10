@@ -1,0 +1,48 @@
+C***********************************************************************        
+C    TGTLST COMMON DICTIONARY                                                   
+C                                                                               
+C  NAME       TYPE     UNITS       DEFINITION                                   
+C  ----       ----     -----       -------------------------------------        
+C  BOUNDE     REAL      FT         EAST DIMENSION OF EASTERN MOST               
+C                                  TARGET                                       
+C                                                                               
+C  BOUNDN     REAL      FT         NORTH DIMENSION OF NORTHERN MOST             
+C                                  TARGET AND NORTHERN MOST GRID                
+C                                  DIMENSION                                    
+C                                                                               
+C  BOUNDS     REAL      FT         SOUTH DIMENSION OF SOUTHERN MOST             
+C                                  TARGET                                       
+C                                                                               
+C  BOUNDW     REAL      FT         WEST DIMENSION OF WESTERN MOST               
+C                                  TARGET AND WESTERN MOST GRID                 
+C                                  DIMENSION                                    
+C                                                                               
+C  COLWTH     REAL      FT         WIDTH OF COLUMNS ON TARGET GRID              
+C                                                                               
+C  DIMMAX     REAL      FT         MAXIMUM DIMENSION OF A                       
+C                                  BRIDGE,BUILDING OR RUNWAY                    
+C                                                                               
+C  ICOLS     INTEGER     -         NUMBER OF COLUMNS ON TARGET GRID             
+C                                                                               
+C  IROWS     INTEGER     -         NUMBER OF ROWS ON TARGET GRID                
+C                                                                               
+C  ISECTF    INTEGER     -         SORTED TARGET ARRAY (ITGSRT) POSITION        
+C                                  OF FIRST TARGET IN GIVEN SECTOR              
+C                                                                               
+C  ISECTL    INTEGER     -         SORTED TARGET ARRAY (ITGSRT) POSITION        
+C                                  OF LAST TARGET IN GIVEN SECTOR               
+C                                                                               
+C  ITGSRT    INTEGER     -         ARRAY OF SORTED TARGET INDICES -             
+C                                  SORTED ON NORTH POSITION (ROW) AND           
+C                                  THEN ON EAST POSITION (COLUMN)               
+C                                                                               
+C  ROWWTH     REAL      FT         WIDTH OF ROWS ON TARGET GRID                 
+C                                                                               
+C***********************************************************************        
+      INTEGER  ICOLS, ISECTF, ISECTL,  IROWS, ITGSRT                            
+      REAL    BOUNDE, BOUNDN, BOUNDS, BOUNDW, COLWTH,                           
+     1        DIMMAX, ROWWTH                                                    
+      COMMON /TGTLST/ BOUNDE, BOUNDN, BOUNDS, BOUNDW, COLWTH,                   
+     1                DIMMAX, ROWWTH,  ICOLS,  IROWS,                           
+     2                ISECTF(MXSCTR),         ISECTL(MXSCTR),                   
+     3              ITGSRT(MXGTGT+1)                                            

@@ -1,0 +1,7 @@
+C     @(#)simset.pcom   5.1  12/10/92  /range/tacts5/incl/s.simset.pcom         
+      REAL    HFLOOR,  HREF,  HWIND, HWINDS, OMEG2D, OMEG2N, PRESIN,            
+     1        SUNDEC,TEMPIN, TNHLNG, TNHLAT,   WIND,  WINDS                     
+      INTEGER NOON                                                              
+      COMMON /SIMSET/ HFLOOR,   HREF,  HWIND, HWINDS, OMEG2D,  OMEG2N,          
+     1                PRESIN, SUNDEC, TEMPIN, TNHLNG, TNHLAT, WIND(2),          
+     2              WINDS(2),   NOON                                            

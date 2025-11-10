@@ -1,0 +1,77 @@
+C     @(#)sv2.pcom      5.2  1/13/93  /range/tacts5/incl/s.sv2.pcom             
+      REAL    RSAVE                                                             
+      INTEGER ISAVE                                                             
+      LOGICAL LSAVE                                                             
+      COMMON /SV2/ RSAVE(MXISVR), ISAVE(MXISVI), LSAVE(MXISVL)                  
+C                                                                               
+C     GENERIC VARIABLES                                                         
+C-----------------------------------------------------------------------        
+      REAL  ATNF1,  ATNFI,  ATNFR,    DDT,   DDT2,   DDT4,  DLRF1,              
+     1      DLRFI,  DLRFR,  DLVF1,  DLVFI,  DLVFR,     DT, DTFRAC,              
+     2        DTH,    DVM,  FTIME,  GRAVW,      H, OMETSQ,      R,              
+     3         RD,      T, TMTOGO,   TOUT,  TOUT2,   TVMI,   TVMR,              
+     4          V,     VD,    VF1,    VFI,    VFR,   VTF1,   VTFI,              
+     5       VTFR,      W,     WD                                               
+C                                                                               
+      EQUIVALENCE (RSAVE(1),   ATNF1)                                           
+      EQUIVALENCE (RSAVE(2),   ATNFI)                                           
+      EQUIVALENCE (RSAVE(3),   ATNFR)                                           
+      EQUIVALENCE (RSAVE(4),   DLRF1)                                           
+      EQUIVALENCE (RSAVE(5),   DLRFI)                                           
+      EQUIVALENCE (RSAVE(6),   DLRFR)                                           
+      EQUIVALENCE (RSAVE(7),   DLVF1)                                           
+      EQUIVALENCE (RSAVE(8),   DLVFR)                                           
+      EQUIVALENCE (RSAVE(9),   DLVFI)                                           
+      EQUIVALENCE (RSAVE(10),  DT)                                              
+      EQUIVALENCE (RSAVE(11),  DTFRAC)                                          
+      EQUIVALENCE (RSAVE(12),  DTH)                                             
+      EQUIVALENCE (RSAVE(13),  DVM)                                             
+      EQUIVALENCE (RSAVE(14),  FTIME)                                           
+      EQUIVALENCE (RSAVE(15),  GRAVW)                                           
+      EQUIVALENCE (RSAVE(16),  H)                                               
+      EQUIVALENCE (RSAVE(17),  OMETSQ)                                          
+      EQUIVALENCE (RSAVE(18),  R)                                               
+      EQUIVALENCE (RSAVE(19),  RD)                                              
+      EQUIVALENCE (RSAVE(20),  T)                                               
+      EQUIVALENCE (RSAVE(21),  TMTOGO)                                          
+      EQUIVALENCE (RSAVE(22),  TOUT)                                            
+      EQUIVALENCE (RSAVE(23),  TOUT2)                                           
+      EQUIVALENCE (RSAVE(24),  TVMI)                                            
+      EQUIVALENCE (RSAVE(25),  TVMR)                                            
+      EQUIVALENCE (RSAVE(26),  V)                                               
+      EQUIVALENCE (RSAVE(27),  VD)                                              
+      EQUIVALENCE (RSAVE(28),  VF1)                                             
+      EQUIVALENCE (RSAVE(29),  VFI)                                             
+      EQUIVALENCE (RSAVE(30),  VFR)                                             
+      EQUIVALENCE (RSAVE(31),  VTF1)                                            
+      EQUIVALENCE (RSAVE(32),  VTFR)                                            
+      EQUIVALENCE (RSAVE(33),  VTFI)                                            
+      EQUIVALENCE (RSAVE(34),  W)                                               
+      EQUIVALENCE (RSAVE(35),  WD)                                              
+C                                                                               
+      INTEGER  ILDLG,   ITER, NISAVE, NLSAVE, NRSAVE                            
+C                                                                               
+      EQUIVALENCE (ISAVE(1),   NISAVE)                                          
+      EQUIVALENCE (ISAVE(2),   NLSAVE)                                          
+      EQUIVALENCE (ISAVE(3),   NRSAVE)                                          
+      EQUIVALENCE (ISAVE(4),   ILDLG)                                           
+C                                                                               
+      LOGICAL LCLOSE, LDTMAX, LGUIDE,  LINIT, LPOSTF, LTHRST, LEWSIM            
+C                                                                               
+      EQUIVALENCE (LSAVE(1),   LCLOSE)                                          
+      EQUIVALENCE (LSAVE(2),   LGUIDE)                                          
+      EQUIVALENCE (LSAVE(3),   LINIT)                                           
+      EQUIVALENCE (LSAVE(4),   LPOSTF)                                          
+      EQUIVALENCE (LSAVE(5),   LTHRST)                                          
+      EQUIVALENCE (LSAVE(6),   LEWSIM)                                          
+C                                                                               
+C     GENERIC VARIABLES FOR MODE 3                                              
+C                                                                               
+C-----------------------------------------------------------------------        
+      EQUIVALENCE (RSAVE(36),  DDT)                                             
+      EQUIVALENCE (RSAVE(37),  DDT2)                                            
+      EQUIVALENCE (RSAVE(38),  DDT4)                                            
+C                                                                               
+      EQUIVALENCE (ISAVE(5),   ITER)                                            
+C                                                                               
+      EQUIVALENCE (LSAVE(7),   LDTMAX)                                          

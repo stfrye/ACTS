@@ -1,0 +1,381 @@
+C     @(#)ecewpn.par    500.6  3/2/93  /range/tacts5/incl/s.ecewpn.par          
+C     THIS INCLUDE FILE CONTAINS ALL SYSTEM, SIMULATION INTERFACE               
+C     AND INTERNAL PARAMETERS FOR THE WEAPON AND ECE SOFTWARE                   
+C     FOR USE IN THE TACTS 5.0 BASELINE SOFTWARE                                
+C                                                                               
+      INTEGER*4 MXACFT, MXBGPS, MXBVST, MXCYCL, MXDMAF, MXDMAX, MXDMAY,           
+     1        MXFLUP, MXGRPS, MXGTGT, MXHARD, MXIADS, MXIERR, MXISLT,           
+     2        MXJERR, MXJSLT, MXKSLT, MXLAA , MXNERR, MXNSLT, MXSCAG,           
+     3        MXSCRB, MXSTIK, MXTHTS, MXUNIT                                    
+C                                                                               
+      INTEGER*4 MXACTP, MXBALT, MXBMBI, MXBRPT, MXBRZN, MXBSTK, MXDSBK,           
+     1        MXDSTP, MXEXRP, MXEXTP, MXGUNI, MXGUNO, MXIEXP, MXLAUP,           
+     2        MXLNCH, MXLSCV, MXMSLI, MXMSLO, MXMSLV, MXNEXE, MXNMAC,           
+     3        MXOCTK, MXOJTP, MXOJP1, MXOUTG, MXOUTM, MXRCID, MXRMTP,           
+     4        MXRWTK, MXSCTR, MXSETP, MXSFAG, MXSFBM, MXSFRB, MXSFRC,           
+     5        MXSIMS, MXSITE, MXSPSW, MXSYMB, MXTCAT, MXTCID, MXTCLL,           
+     6        MXTERR, MXTGSB, MXTGSG, MXTGSL, MXTHID, MXTHTP, MXTTYP            
+C                                                                               
+      INTEGER*4 MXABOJ, MXACNR, MXACRF, MXANDP, MXANTB, MXANTP, MXARMB,           
+     1        MXASND, MXBRLN, MXCMDQ, MXEA6B, MXEABP, MXEATH, MXEPDT,           
+     2        MXEQMD, MXEWBA, MXEWBE, MXEWTP, MXHFBA, MXHFBE, MXHFTP,           
+     3        MXHMSG, MXHWTP, MXIAPU, MXIPOD, MXIRI , MXIRL , MXIRR ,           
+     4        MXISVI, MXISVL, MXISVR, MXJBND, MXJMOD, MXJRI , MXJRL ,           
+     5        MXJRR , MXJSVI, MXJSVL, MXJSVR, MXJVER, MXKRI , MXKRL ,           
+     6        MXKRR , MXKSVI, MXKSVL, MXKSVR, MXMHMB, MXMHMU, MXMHMW,           
+     7        MXMODE, MXMSDT, MXNRI , MXNRL , MXNRR , MXNSVI, MXNSVL,           
+     8        MXNSVR, MXOBJ , MXPARM, MXPSTH, MXRBPT, MXRBSL, MXRELD,           
+     9        MXRFBD, MXRFOJ, MXTHAC, MXTHSN, MXTKDT, MXTSCH, MXTSMP,           
+     A        MXTSTP                                                            
+C                                                                               
+      LOGICAL*4 LPBAAA, LPCHFF, LPDMA , LPLAA , LPOBJ , LPOCCC, LPSPCM,           
+     1        LPTERB, LPTERG, LPTERM, LPTSRT                                    
+C                                                                               
+C***********************************************************************        
+C     SYSTEM LEVEL CSC PARAMETERS                                               
+C                                                                               
+C     THE PARAMETERS BELOW ARE RELEVANT TO A MAJORITY OF THE                    
+C     SIMULATION SOFTWARE MODULES.                                              
+C                                                                               
+C       MXACFT     NUMBER OF HIGH ACTIVITY AIRCRAFT                             
+C       MXBGPS     NUMBER OF POSSIBLE BULLET GROUPS PER SLOT                    
+C       MXBVST     NUMBER OF POSSIBLE WEAPON/TARGET SCORINGS                    
+C       MXCYCL     FRAMES WITHIN SYSTEM CYCLE                                   
+C       MXDMAF     TERRAIN COMMON TERDAT FILL PARAMETER                         
+C       MXDMAX     TERRAIN ELEVATION ARRAY SIZE (X)                             
+C       MXDMAY     TERRAIN ELEVATION ARRAY SIZE (Y)                             
+C       MXFLUP     AIRCRAFT FILTER POSITIONS UPDATED IN A CYCLE;                
+C                     SHOULD ALWAYS BE SET TO MXACFT/MXCYCL                     
+C       MXGRPS     NUMBER OF TOTAL POSSIBLE BULLET GROUPS ALL SLOTS             
+C       MXGTGT     NUMBER OF GROUND TARGETS FOR SCORING                         
+C       MXHARD     NUMBER OF HARDWARE/RADIATING THREATS                         
+C       MXIADS     NUMBER OF SIMULATION MISSIONS / IADS                         
+C       MXIERR     NUMBER OF POSSIBLE ERROR CODES                               
+C       MXISLT     NUMBER OF MISSILE SLOTS (ISLOTS)                             
+C       MXJERR     MAXIMUM SIZE OF ERROR ARRAY FOR A/A & AAA GUNS               
+C       MXJSLT     NUMBER OF GUN SLOTS (JSLOTS)                                 
+C       MXKSLT     NUMBER OF BOMB SLOTS (KSLOTS)                                
+C       MXLAA      NUMBER OF LOW ACTIVITY AIRCRAFT                              
+C       MXNERR     MAXIMUM SIZE OF ERROR ARRAY FOR A/G GUNS                     
+C       MXNSLT     NUMBER OF A/G GUN SLOTS (NSLOTS)                             
+C       MXSCAG     TARGETS SCORED PER A/G GUN                                   
+C       MXSCRB     TARGETS SCORED PER BOMB (LGB/NDWS)                           
+C       MXSTIK     NUMBER OF POSSIBLE BOMBS, ROCKETS OR MINES                   
+C       MXTHTS     NUMBER OF POSSIBLE THREATS                                   
+C       MXUNIT     NUMBER OF MILES UNITS                                        
+C***********************************************************************        
+      PARAMETER (MXACFT =    25)
+      PARAMETER (MXBGPS =     50)                                               
+      PARAMETER (MXCYCL =      1)                                               
+      PARAMETER (MXDMAF =      1)                                               
+      PARAMETER (MXDMAX =      1)                                               
+      PARAMETER (MXDMAY =      1)                                               
+      PARAMETER (MXFLUP =    25)
+      PARAMETER (MXGTGT =      2)                                               
+      PARAMETER (MXHARD =      2)                                               
+      PARAMETER (MXIADS =      0)                                               
+      PARAMETER (MXISLT =	  4)
+      PARAMETER (MXJSLT = MXISLT)                                               
+      PARAMETER (MXKSLT =     4)                                               
+      PARAMETER (MXLAA	=    0)
+      PARAMETER (MXNSLT = MXISLT)                                               
+      PARAMETER (MXSCAG =     25)                                               
+      PARAMETER (MXSCRB =      5)                                               
+      PARAMETER (MXSTIK =     22)                                               
+      PARAMETER (MXTHTS =     0)
+      PARAMETER (MXUNIT =      1)                                               
+C                                                                               
+      PARAMETER (MXBVST = MXSTIK*MXSCRB)                                        
+      PARAMETER (MXGRPS = MXJSLT*MXBGPS)                                        
+      PARAMETER (MXIERR =      MXISLT+1)                                        
+      PARAMETER (MXJERR =      MXJSLT+1)                                        
+      PARAMETER (MXNERR =      MXNSLT+1)                                        
+C                                                                               
+C***********************************************************************        
+C     SIMULATION INTERFACE CSC PARAMETERS                                       
+C                                                                               
+C     THE PARAMETERS BELOW GOVERN THE RELATIONSHIP OF WEAPON AND ECE            
+C     CSC'S WITH EACH OTHER AND WITH CSC'S OF THE CCS SUPPORT SOFTWARE.         
+C                                                                               
+C       LPBAAA     TRUE = RANGE SUPPORTS BARRAGE AAA                            
+C       LPCHFF     TRUE = RANGE SUPPORTS CHAFF                                  
+C       LPDMA      TRUE = RANGE SUPPORTS DMA TERRAIN DB USAGE (TERDAT)          
+C       LPLAA      TRUE = RANGE SUPPORTS LOW ACTIVITY AIRCRAFT                  
+C       LPOBJ      TRUE = RANGE SUPPORTS ON-BOARD JAMMERS                       
+C       LPOCCC     TRUE = RANGE SUPPORTS OCCC INTERFACE                         
+C       LPSPCM     TRUE = RANGE SUPPORTS SPCM                                   
+C       MXACTP     NUMBER OF AIRCRAFT TYPES                                     
+C       MXBALT     BARRAGE AAA FIRE ZONE ALTITUDE BINS                          
+C       MXBMBI     NUMBER OF PECULIAR INPUTS FOR BOMBS                          
+C       MXBRPT     POINTS DEFINING BARRAGE AAA FIRE ZONES                       
+C       MXBRZN     MAXIMUM NUMBER OF BARRAGE AAA FIRE ZONES                     
+C       MXBSTK     NUMBER OF BOMBS SIMULATED PER STICK                          
+C       MXDSBK     BANKS PER DISPENSER                                          
+C       MXDSTP     SPCM DISPENSER TYPES                                         
+C       MXEXRP     EXPENDABLES IN A RECURRENT LOAD PATTERN                      
+C       MXEXTP     EXPENDABLE TYPES                                             
+C       MXGUNI     NUMBER OF POSSIBLE GUN-PECULIAR INPUTS PER GUN               
+C       MXGUNO     NUMBER OF POSSIBLE GUN-PECULIAR OUTPUTS PER GUN              
+C       MXIEXP     NUMBER OF POSSIBLE EXPENDABLE SLOTS (SPCM)                   
+C       MXLAUP     LOW ACTIVITY AIRCRAFT UPDATED BY ECE SIM                     
+C       MXLNCH     SAM, AAA, AND ARM LAUNCHES REQUESTED BY ECE SIM              
+C       MXLSCV     LOW ACTIVITY AIRCRAFT IN A SENSOR CRITICAL VOLUME            
+C       MXMSLI     NUMBER OF POSSIBLE MISSILE-PECULIAR INPUTS                   
+C       MXMSLO     NUMBER OF POSSIBLE MISSILE-PECULIAR OUTPUTS                  
+C       MXMSLV     COMMON MTESPT SALVO COUNT                                    
+C       MXNEXE     NEW EXPENDABLE EVENTS                                        
+C       MXNMAC     TOTAL NUMBER OF HIGH AND LOW ACTIVITY AIRCRAFT               
+C       MXOCTK     OCCC TRACK FILES                                             
+C       MXOJTP     ON-BOARD JAMMER TYPES                                        
+C       MXOJP1     ON-BOARD JAMMER TYPES PLUS 1                                 
+C       MXOUTG     NUMBER OF GUN-PECULIAR OUTPUTS FOR A/A & AAA GUNS            
+C       MXOUTM     NUMBER OF TOTAL POSSIBLE MISSILE-PECULIAR OUTPUTS            
+C       MXRCID     RADAR CONSOLE ID'S                                           
+C       MXRMTP     RADAR AIR-TO-AIR MISSILE TYPES                               
+C       MXRWTK     RWR TRACK FILES PER AIRCRAFT                                 
+C       MXSCTR     MAXIMUM NUMBER OF RANGE SECTORS                              
+C       MXSETP     SPCM EVENT TYPES                                             
+C       MXSFAG     SCORING LOAD LEVELING PARAMETER (A/G GUN)                    
+C       MXSFBM     SCORING LOAD LEVELING PARAMETER (NDWS)                       
+C       MXSFRB     SCORING LOAD LEVELING PARAMETER (MISSILES)                   
+C       MXSFRC     COMMON SENSIN FIRE CONTROL INPUTS                            
+C       MXSIMS     WEAPON SIMS SUPPORTED BY ECE SIMULATION                      
+C       MXSITE     GROUND THREAT SITES FOR WHICH PANORAMIC MASKING              
+C                     DATA EXISTS                                               
+C       MXSPSW     SPCM SWITCHES                                                
+C       MXSYMB     RWR DISPLAYABLE SYMBOLS PER AIRCRAFT                         
+C       MXTCAT     CATEGORIES FOR GROUND TARGET TYPES                           
+C       MXTCID     TACTICAL CONSOLE ID'S                                        
+C       MXTCLL     NUMBER OF TARGETS WITHIN SELECTION RESOLUTION CELL           
+C       MXTERR     TERRAIN POINT/FEATURES IN PANORAMIC DATABASE                 
+C       MXTGSB     MAXIMUM NDWS TARGETS CONSIDERED FOR SCORING                  
+C       MXTGSG     MAXIMUM GUN TARGETS CONSIDERED FOR SCORING                   
+C       MXTGSL     MAXIMUM MISSILE TARGETS CONSIDERED FOR SCORING               
+C       MXTHID     THREAT ID NUMBERS                                            
+C       MXTHTP     NUMBER OF THREAT TYPES                                       
+C       MXTTYP     TYPE OF GROUND TARGETS FOR SCORING                           
+C***********************************************************************        
+      PARAMETER (LPBAAA =  .FALSE.)                                              
+      PARAMETER (LPCHFF =  .FALSE.)                                              
+      PARAMETER (LPDMA  =  .FALSE.)                                              
+      PARAMETER (LPLAA  =  .FALSE.)                                              
+      PARAMETER (LPOBJ  =  .FALSE.)                                              
+      PARAMETER (LPOCCC =  .FALSE.)                                              
+      PARAMETER (LPSPCM =  .FALSE.)                                             
+      PARAMETER (MXACTP =     38)                                               
+      PARAMETER (MXBALT =      8)                                               
+      PARAMETER (MXBMBI =      6)                                               
+      PARAMETER (MXBRPT =      6)                                               
+      PARAMETER (MXBRZN =     20)                                               
+      PARAMETER (MXBSTK =      3)                                               
+      PARAMETER (MXDSBK =      4)                                               
+      PARAMETER (MXDSTP =      3)                                               
+      PARAMETER (MXEXRP =      6)                                               
+      PARAMETER (MXEXTP =      4)                                               
+      PARAMETER (MXGUNI =      5)                                               
+      PARAMETER (MXGUNO =      5)                                               
+      PARAMETER (MXIEXP =     72)                                               
+      PARAMETER (MXLAUP =      5)                                               
+      PARAMETER (MXLNCH =     10)                                               
+      PARAMETER (MXLSCV =     10)                                               
+      PARAMETER (MXMSLI =     40)                                               
+      PARAMETER (MXMSLO =     23)                                               
+      PARAMETER (MXMSLV =      6)                                               
+      PARAMETER (MXNEXE =      4)                                               
+      PARAMETER (MXNMAC = MXACFT+MXLAA)                                         
+      PARAMETER (MXOCTK =     20)                                               
+      PARAMETER (MXOJTP =      7)                                               
+      PARAMETER (MXOJP1 = MXOJTP+1)                                             
+      PARAMETER (MXOUTG = MXGUNO*MXJSLT)                                        
+      PARAMETER (MXOUTM = MXMSLO*MXISLT)                                        
+      PARAMETER (MXRCID =      4)                                               
+      PARAMETER (MXRMTP =     10)                                               
+      PARAMETER (MXRWTK =     21)                                               
+      PARAMETER (MXSCTR =      1)                                                  
+      PARAMETER (MXSETP =      4)                                               
+      PARAMETER (MXSFAG =    100)                                               
+      PARAMETER (MXSFBM =    100)                                               
+      PARAMETER (MXSFRB =    100)                                               
+      PARAMETER (MXSFRC =     10)                                               
+      PARAMETER (MXSIMS =      6)                                               
+      PARAMETER (MXSITE =     50)                                               
+      PARAMETER (MXSPSW =     15)                                               
+      PARAMETER (MXSYMB =     15)                                               
+      PARAMETER (MXTCAT =      5)                                               
+      PARAMETER (MXTCID =      4)                                               
+      PARAMETER (MXTCLL =      5)                                               
+      PARAMETER (MXTERR =  0)
+      PARAMETER (MXTGSB = MXGTGT)                                               
+      PARAMETER (MXTGSG = MXGTGT)                                               
+      PARAMETER (MXTGSL = MXGTGT)                                               
+      PARAMETER (MXTHID =     20)                                               
+      PARAMETER (MXTHTP =     50)                                               
+      PARAMETER (MXTTYP =     28)                                               
+C                                                                               
+C***********************************************************************        
+C     SIMULATION INTERNAL CSC PARAMETERS                                        
+C                                                                               
+C     THE PARAMETERS BELOW ARE USED INTERNALLY TO WEAPON AND ECE CSC'S          
+C     TO MAXIMIZE SOFTWARE READABILITY AND MINIMIZE MAINTENANCE COSTS.          
+C                                                                               
+C       LPTERB     TRUE = RANGE SUPPORTS TERDAT FOR NDWS                        
+C       LPTERG     TRUE = RANGE SUPPORTS TERDAT FOR GUNS                        
+C       LPTERM     TRUE = RANGE SUPPORTS TERDAT FOR MISSILES                    
+C       LPTSRT     TRUE = GROUND TARGETS SORTED DURING SCORING                  
+C       MXABOJ     AZIMUTH BINS FOR ON-BOARD JAMMERS                            
+C       MXACNR     AIRCRAFT CLOSEST TO EACH THREAT                              
+C       MXACRF     MAXIMUM RF BANDS FOR AIRCRAFT RCS DATA                       
+C       MXANDP     NUMBER OF THREAT ANTENNA PATTERN DATA POINTS                 
+C       MXANTB     NUMBER OF BREAK POINTS IN THREAT ANTENNA PATTERN             
+C       MXANTP     NUMBER OF THREAT ANTENNA PATTERN TYPES                       
+C       MXARMB     NUMBER OF ARM FREQUENCY BANDS                                
+C       MXASND     THREATS UNDER CENTRAL CC WHICH CAN BE ASSIGNED               
+C                     TO ANY TARGET                                             
+C       MXBRLN     IDENTIFIES BURST LENGTH TO BE USED BY AAA GUNS               
+C       MXCMDQ     MAXIMUM POSITION IN THE COMMAND QUEUE                        
+C       MXEA6B     EA-6B AIRCRAFT                                               
+C       MXEABP     NUMBER OF BREAK PTS IN EA-6B JAMMING ANTENNA PATTERN         
+C       MXEATH     PRODUCT OF MAX NUMBER OF EA-6B'S AND MAX NUMBER OF           
+C                     THREATS                                                   
+C       MXEPDT     EA-6B AIRCRAFT EQUIPMENT PERFORMANCE PARAMETERS              
+C       MXEQMD     EARLY-WARNING/HEIGHT-FINDING RADAR ID FOR EA-6B              
+C                     EQUIP MODE                                                
+C       MXEWBA     NUMBER OF BREAK POINTS IN EWR ANTENNA PATTERN -              
+C                     AZIMUTH PLANE                                             
+C       MXEWBE     NUMBER OF BREAK POINTS IN EWR ANTENNA PATTERN -              
+C                    ELEVATION PLANE                                            
+C       MXEWTP     EARLY-WARNING RADAR TYPES                                    
+C       MXHFBA     NUMBER OF BREAK POINTS IN HFR ANTENNA PATTERN -              
+C                    AZIMUTH PLANE                                              
+C       MXHFBE     NUMBER OF BREAK POINTS IN HFR ANTENNA PATTERN -              
+C                    ELEVATION PLANE                                            
+C       MXHFTP     HEIGHT-FINDING RADAR TYPES                                   
+C       MXHMSG     MAXIMUM NUMBER OF STORED MISSILE HAND-OFF MESSAGES           
+C       MXHWTP     HARDWARE THREAT TYPES                                        
+C       MXIAPU     NUMBER OF APU'S IN WHICH ECE SOFTWARE IS RESIDENT            
+C       MXIPOD     EA-6B JAMMING PODS                                           
+C       MXIRI      INTEGER REENTRANCY VARIABLES FOR MISSILES                    
+C       MXIRL      LOGICAL REENTRANCY VARIABLES FOR MISSILES                    
+C       MXIRR      REAL REENTRANCY VARIABLES FOR MISSILES                       
+C       MXISVI     INTEGER SAVE VARIABLES FOR MISSILES                          
+C       MXISVL     LOGICAL SAVE VARIABLES FOR MISSILES                          
+C       MXISVR     REAL SAVE VARIABLES FOR MISSILES                             
+C       MXJBND     EA-6B JAMMING FREQUENCY BAND TYPES                           
+C       MXJMOD     EA-6B JAMMING MODES                                          
+C       MXJRI      INTEGER REENTRANCY VARIABLES FOR A/A AND AAA GUNS            
+C       MXJRL      LOGICAL REENTRANCY VARIABLES FOR A/A AND AAA GUNS            
+C       MXJRR      REAL REENTRANCY VARIABLES FOR A/A AND AAA GUNS               
+C       MXJSVI     INTEGER SAVE VARIABLES FOR A/A AND AAA GUNS                  
+C       MXJSVL     LOGICAL SAVE VARIABLES FOR A/A AND AAA GUNS                  
+C       MXJSVR     REAL SAVE VARIABLES FOR A/A AND AAA GUNS                     
+C       MXJVER     SUBROUTINE JVERS NUMBER                                      
+C       MXKRI      INTEGER REENTRANCY VARIABLES FOR BOMBS                       
+C       MXKRL      LOGICAL REENTRANCY VARIABLES FOR BOMBS                       
+C       MXKRR      REAL REENTRANCY VARIABLES FOR BOMBS                          
+C       MXKSVI     INTEGER SAVE VARIABLES FOR BOMBS                             
+C       MXKSVL     LOGICAL SAVE VARIABLES FOR BOMBS                             
+C       MXKSVR     REAL SAVE VARIABLES FOR BOMBS                                
+C       MXMHMB     MAX NUMBER OF BLOCKS IN A MSL HAND-OFF MESSAGE               
+C       MXMHMU     MAX NUMBER OF MSL HAND-OFF MESSAGES CURRENTLY USED           
+C       MXMHMW     MAX NUMBER OF WORDS/BLOCK IN A MSL HAND-OFF MESSAGE          
+C       MXMODE     THREAT OPERATING MODES                                       
+C       MXMSDT     EA-6B PECULIAR MISSION DATA ITEMS                            
+C       MXNRI      INTEGER REENTRANCY VARIABLES FOR A/G GUNS                    
+C       MXNRL      LOGICAL REENTRANCY VARIABLES FOR A/G GUNS                    
+C       MXNRR      REAL REENTRANCY VARIABLES FOR A/G GUNS                       
+C       MXNSVI     INTEGER SAVE VARIABLES FOR  A/G GUNS                         
+C       MXNSVL     LOGICAL SAVE VARIABLES FOR A/G GUNS                          
+C       MXNSVR     REAL SAVE VARIABLES FOR A/G GUNS                             
+C       MXOBJ      ON-BOARD JAMMERS PER AIRCRAFT (FORE,AFT,CTR,RW,LW)           
+C       MXPARM     EA-6B PRESELECTED MISSILE DATA ITEMS                         
+C       MXPSTH     PSEUDO-TRACK FILES PER THREAT                                
+C       MXRBPT     MAXIMUM POINTER POSITION IN TACTS A/C FILTER DATA            
+C                     ROLLING BUFFER                                            
+C       MXRBSL     SLOTS IN TACTS A/C FILTER DATA ROLLING BUFFER                
+C       MXRELD     RELOAD PROCESSES PER THREAT                                  
+C       MXRFBD     MAXIMUM RF BANDS FOR CHAFF RCS                               
+C       MXRFOJ     RF FREQUENCY BANDS FOR ON-BOARD JAMMERS                      
+C       MXTHAC     PRODUCT OF MXTHTS*MXACFT                                     
+C       MXTHSN     NUMBER OF THREATS+1 WHICH CAN BE ASSIGNED                    
+C                     TO AN AIRCRAFT                                            
+C       MXTKDT     TRACKING DYNAMICS DATA ITEMS                                 
+C       MXTSCH     MAXIMUM TIME SLICES FOR CHAFF RCS                            
+C       MXTSMP     TRES HARDWARE TO SOFTWARE THREAT TYPE MAPPINGS               
+C       MXTSTP     TASET THREAT TYPES                                           
+C***********************************************************************        
+      PARAMETER (LPTERB =  .FALSE.)                                             
+      PARAMETER (LPTERG =  .FALSE.)                                             
+      PARAMETER (LPTERM =  .FALSE.)                                             
+      PARAMETER (LPTSRT =   .TRUE.)                                             
+      PARAMETER (MXABOJ =      6)                                               
+      PARAMETER (MXACNR =      9)                                               
+      PARAMETER (MXACRF =      4)                                               
+      PARAMETER (MXANDP =    100)                                               
+      PARAMETER (MXANTB =      6)                                               
+      PARAMETER (MXANTP =     20)                                               
+      PARAMETER (MXARMB =     10)                                               
+      PARAMETER (MXASND =      2)                                               
+      PARAMETER (MXBRLN =      3)                                               
+      PARAMETER (MXCMDQ =      5)                                               
+      PARAMETER (MXEA6B =      3)                                               
+      PARAMETER (MXEABP =      3)                                               
+      PARAMETER (MXEATH = MXEA6B*MXTHTS)                                        
+      PARAMETER (MXEPDT =     10)                                               
+      PARAMETER (MXEQMD =      3)                                               
+      PARAMETER (MXEWBA =      5)                                               
+      PARAMETER (MXEWBE =      8)                                               
+      PARAMETER (MXEWTP =     30)                                               
+      PARAMETER (MXHFBA =      5)                                               
+      PARAMETER (MXHFBE =      5)                                               
+      PARAMETER (MXHFTP =     10)                                               
+      PARAMETER (MXHMSG =     40)                                               
+      PARAMETER (MXHWTP =     60)                                               
+      PARAMETER (MXIAPU =      3)                                               
+      PARAMETER (MXIPOD =     10)                                               
+      PARAMETER (MXISVI =     20)                                               
+      PARAMETER (MXISVL =     40)                                               
+      PARAMETER (MXISVR =    100)                                               
+      PARAMETER (MXJBND =      7)                                               
+      PARAMETER (MXJMOD =      3)                                               
+      PARAMETER (MXJSVI =     15)                                               
+      PARAMETER (MXJSVL =     10)                                               
+      PARAMETER (MXJSVR =     25)                                               
+      PARAMETER (MXJVER =    500)                                               
+      PARAMETER (MXKSVI =     10)                                               
+      PARAMETER (MXKSVL =     10)                                               
+      PARAMETER (MXKSVR =     70)                                               
+      PARAMETER (MXMHMB =     20)                                               
+      PARAMETER (MXMHMU =      7)                                               
+      PARAMETER (MXMHMW =      5)                                               
+      PARAMETER (MXMODE =     11)                                               
+      PARAMETER (MXMSDT =     20)                                               
+      PARAMETER (MXNSVI =     15)                                               
+      PARAMETER (MXNSVL =     10)                                               
+      PARAMETER (MXNSVR =     25)                                               
+      PARAMETER (MXOBJ  =      5)                                               
+      PARAMETER (MXPARM =     10)                                               
+      PARAMETER (MXPSTH =      6)                                               
+      PARAMETER (MXRBPT =    120)                                               
+      PARAMETER (MXRBSL =      9)                                               
+      PARAMETER (MXRELD =     16)                                               
+      PARAMETER (MXRFBD =      7)                                               
+      PARAMETER (MXRFOJ =      4)                                               
+      PARAMETER (MXTHAC = MXTHTS*MXACFT)                                        
+      PARAMETER (MXTHSN = MXTHTS+1)                                             
+      PARAMETER (MXTKDT =     12)                                               
+      PARAMETER (MXTSCH =      4)                                               
+      PARAMETER (MXTSMP =     11)                                               
+      PARAMETER (MXTSTP =      6)                                               
+C                                                                               
+      PARAMETER (MXIRI = MXISVI*MXISLT)                                         
+      PARAMETER (MXIRL = MXISVL*MXISLT)                                         
+      PARAMETER (MXIRR = MXISVR*MXISLT)                                         
+      PARAMETER (MXJRI = MXJSVI*MXJSLT)                                         
+      PARAMETER (MXJRL = MXJSVL*MXJSLT)                                         
+      PARAMETER (MXJRR = MXJSVR*MXJSLT)                                         
+      PARAMETER (MXKRI = MXKSVI*MXKSLT)                                         
+      PARAMETER (MXKRL = MXKSVL*MXKSLT)                                         
+      PARAMETER (MXKRR = MXKSVR*MXKSLT)                                         
+      PARAMETER (MXNRI = MXNSVI*MXNSLT)                                         
+      PARAMETER (MXNRL = MXNSVL*MXNSLT)                                         
+      PARAMETER (MXNRR = MXNSVR*MXNSLT)                                         

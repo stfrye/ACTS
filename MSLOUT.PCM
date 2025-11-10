@@ -1,0 +1,17 @@
+C     @(#)mslout.pcom   5.1  12/10/92  /range/tacts5/incl/s.mslout.pcom         
+      REAL     DMISS, DISTME, DISTMN, DISTMU, GENIDM, OUTMSL, PECIDM,           
+     1            PK,  POSME,  POSMN,  POSMU, TIMTGO,    TOF, WEPANG,           
+     2        WEPSPD                                                            
+      INTEGER IERROR,  IFAIL, IFAIL2, IFAIL3                                    
+      LOGICAL LARMCT, LDRCOS, LEWWDN, LWDONE                                    
+      COMMON /MSLOUT/ DMISS(MXISLT), DISTME(MXISLT), DISTMN(MXISLT),            
+     1               DISTMU(MXISLT),         GENIDM, OUTMSL(MXOUTM),            
+     2               PECIDM(MXISLT),     PK(MXISLT),  POSME(MXISLT),            
+     3                POSMN(MXISLT),  POSMU(MXISLT), TIMTGO(MXISLT),            
+     4                  TOF(MXISLT), WEPANG(MXISLT), WEPSPD(MXISLT),            
+     5               IERROR(MXIERR),  IFAIL(MXISLT), IFAIL2(MXISLT),            
+     6               IFAIL3(MXISLT), LARMCT(MXISLT), LDRCOS(MXISLT),            
+     7               LEWWDN(MXISLT), LWDONE(MXISLT)                             
+      INTEGER IOUTM(MXOUTM)                                                     
+      LOGICAL LOUTM(MXOUTM)                                                     
+      EQUIVALENCE (OUTMSL(1), LOUTM(1), IOUTM(1))                               

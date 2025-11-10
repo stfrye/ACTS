@@ -1,0 +1,88 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: dtdi - Win32 Jordan--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating command line "rc.exe /l 0x409 /fo"dtdi___Win32_Jordan/dtdi.res" /d "_DEBUG" "C:\ACTS\DTDI\dtdi.rc"" 
+Creating temporary file "C:\DOCUME~1\sfrye\LOCALS~1\Temp\RSP25.tmp" with contents
+[
+/nologo /MT /W3 /Gm /GX /Zi /Od /I "\ACTS\include\\" /I "\ACTS\include\SimBuilder\\" /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_MBCS" /D "_CSIMS" /D "_SIMBLD" /D "_JORDAN" /FR"dtdi___Win32_Jordan/" /Fp"dtdi___Win32_Jordan/dtdi.pch" /Yu"stdafx.h" /Fo"dtdi___Win32_Jordan/" /Fd"dtdi___Win32_Jordan/" /FD /GZ /c 
+"C:\ACTS\DTDI\ConvertDAT_IDDS.cpp"
+]
+Creating command line "cl.exe @C:\DOCUME~1\sfrye\LOCALS~1\Temp\RSP25.tmp" 
+Creating temporary file "C:\DOCUME~1\sfrye\LOCALS~1\Temp\RSP26.tmp" with contents
+[
+/nologo /subsystem:windows /incremental:no /pdb:"dtdi___Win32_Jordan/dtdi.pdb" /debug /machine:I386 /nodefaultlib:"libc.lib" /nodefaultlib:"libcmt.lib" /out:"dtdi___Win32_Jordan/dtdi.exe" /pdbtype:sept 
+.\dtdi___Win32_Jordan\cfgFunctions.obj
+.\dtdi___Win32_Jordan\ClearData.obj
+.\dtdi___Win32_Jordan\CommonFunctions.obj
+.\dtdi___Win32_Jordan\ConvertACMI_IDDS.obj
+.\dtdi___Win32_Jordan\ConvertDAT_IDDS.obj
+.\dtdi___Win32_Jordan\createfile.obj
+.\dtdi___Win32_Jordan\data_file.obj
+.\dtdi___Win32_Jordan\DataFileOps.obj
+.\dtdi___Win32_Jordan\ds_teq.obj
+.\dtdi___Win32_Jordan\dtdi.obj
+.\dtdi___Win32_Jordan\dtdi.res
+.\dtdi___Win32_Jordan\dtdiDlg.obj
+.\dtdi___Win32_Jordan\DTDIoptions.obj
+.\dtdi___Win32_Jordan\Eceflib.obj
+.\dtdi___Win32_Jordan\faacsims.obj
+.\dtdi___Win32_Jordan\GenUtil.obj
+.\dtdi___Win32_Jordan\ProgressBar.obj
+.\dtdi___Win32_Jordan\PWSTHT.obj
+.\dtdi___Win32_Jordan\ReadCards.obj
+.\dtdi___Win32_Jordan\SelectSize.obj
+.\dtdi___Win32_Jordan\SelectTime.obj
+.\dtdi___Win32_Jordan\StdAfx.obj
+.\dtdi___Win32_Jordan\UnloadData.obj
+.\dtdi___Win32_Jordan\write_IDDS.obj
+.\dtdi___Win32_Jordan\Wsisim.obj
+]
+Creating command line "link.exe @C:\DOCUME~1\sfrye\LOCALS~1\Temp\RSP26.tmp"
+<h3>Output Window</h3>
+Compiling resources...
+Compiling...
+ConvertDAT_IDDS.cpp
+Linking...
+Creating temporary file "C:\DOCUME~1\sfrye\LOCALS~1\Temp\RSP28.tmp" with contents
+[
+/nologo /o"dtdi___Win32_Jordan/dtdi.bsc" 
+.\dtdi___Win32_Jordan\StdAfx.sbr
+.\dtdi___Win32_Jordan\cfgFunctions.sbr
+.\dtdi___Win32_Jordan\ClearData.sbr
+.\dtdi___Win32_Jordan\CommonFunctions.sbr
+.\dtdi___Win32_Jordan\ConvertACMI_IDDS.sbr
+.\dtdi___Win32_Jordan\ConvertDAT_IDDS.sbr
+.\dtdi___Win32_Jordan\createfile.sbr
+.\dtdi___Win32_Jordan\data_file.sbr
+.\dtdi___Win32_Jordan\DataFileOps.sbr
+.\dtdi___Win32_Jordan\ds_teq.sbr
+.\dtdi___Win32_Jordan\dtdi.sbr
+.\dtdi___Win32_Jordan\dtdiDlg.sbr
+.\dtdi___Win32_Jordan\DTDIoptions.sbr
+.\dtdi___Win32_Jordan\Eceflib.sbr
+.\dtdi___Win32_Jordan\faacsims.sbr
+.\dtdi___Win32_Jordan\GenUtil.sbr
+.\dtdi___Win32_Jordan\ProgressBar.sbr
+.\dtdi___Win32_Jordan\PWSTHT.sbr
+.\dtdi___Win32_Jordan\ReadCards.sbr
+.\dtdi___Win32_Jordan\SelectSize.sbr
+.\dtdi___Win32_Jordan\SelectTime.sbr
+.\dtdi___Win32_Jordan\UnloadData.sbr
+.\dtdi___Win32_Jordan\write_IDDS.sbr
+.\dtdi___Win32_Jordan\Wsisim.sbr]
+Creating command line "bscmake.exe @C:\DOCUME~1\sfrye\LOCALS~1\Temp\RSP28.tmp"
+Creating browse info file...
+<h3>Output Window</h3>
+
+
+
+<h3>Results</h3>
+dtdi.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

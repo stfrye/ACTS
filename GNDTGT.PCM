@@ -1,0 +1,51 @@
+C     @(#)gndtgt.pcom   5.1  12/10/92  /range/tacts5/incl/s.gndtgt.pcom         
+C***********************************************************************        
+C    GNDTGT COMMON DICTIONARY                                                   
+C                                                                               
+C  NAME       TYPE     UNITS       DEFINITION                                   
+C  ----       ----     -----       -------------------------------------        
+C  COSANG     REAL       -         COSINE OF TARGET ANGLE                       
+C  POSTGE     REAL       FT        EAST TARGET POSITION                         
+C  POSTGN     REAL       FT        NORTH TARGET POSITION                        
+C  POSTGU     REAL       FT        UP TARGET POSITION                           
+C  SHLDAN     REAL      DEG        HALF ANGLE OF THE SHIELDED SECTOR            
+C                                  (0 - 180)                                    
+C  SHLDIS     REAL       FT        DISTANCE FROM TARGET TO REVETMENT            
+C  SINANG     REAL      DEG        SINE OF TARGET ANGLE                         
+C  TGTLEN     REAL       FT        TARGET LENGTH (BUILDINGS, RUNWAYS,           
+C                                  BRIDGES, AND PERSONEL)                       
+C  TGTWID     REAL       FT        TARGET WIDTH (BUILDINGS, RUNWAYS,            
+C                                  BRIDGES, AND PERSONEL)                       
+C  VELTGE     REAL     FT/SEC      EAST COMPONENT OF TARGET VELOCITY            
+C  VELTGN     REAL     FT/SEC      NORTH COMPONENT OF TARGET VELOCITY           
+C  VELTGU     REAL     FT/SEC      UP COMPONENT OF TARGET VELOCITY              
+C  IAGGMN   INTEGER       -        INDEX IDENTIFYING AIR TO GROUND              
+C                                  GUN MISSION TYPE                             
+C  IBMBMN   INTEGER       -        INDEX IDENTIFYING BOMB MISSION TYPE          
+C  IMSLMN   INTEGER       -        INDEX IDENTIFYING MISSILE MISSION            
+C                                  TYPE                                         
+C  ITGT     INTEGER       -        IDENTIFICATION NUMBER OF TARGET              
+C  ITGTYP   INTEGER       -        TARGET TYPE                                  
+C  ITMSSN   INTEGER       -        MISSION CODE FOR INDIVIDUAL TARGETS          
+C                                  IN DATA BASE                                 
+C  NBTGTS   INTEGER       -        NUMBER OF TARGETS AVAILABLE FOR              
+C                                  SCORING                                      
+C  LIVE     LOGICAL       -        TARGET STATUS:  TRUE = LIVE                  
+C                                  FALSE = DEAD                                 
+C  LTGTUP   LOGICAL       -        FLAG INDICATING STATUS CHANGES IN            
+C                                  TARGET DATA BASE                             
+C***********************************************************************        
+      LOGICAL   LIVE, LTGTUP                                                    
+      INTEGER IAGGMN, IBMBMN, IMSLMN,   ITGT, ITGTYP, ITMSSN,                   
+     1        NBTGTS                                                            
+      REAL    COSANG, POSTGE, POSTGN, POSTGU, SHLDAN, SHLDIS,                   
+     1        SINANG, TGTDUM, TGTLEN, TGTWID, VELTGE, VELTGN,                   
+     2        VELTGU                                                            
+      COMMON /GNDTGT/ COSANG(MXGTGT),   POSTGE(MXGTGT), POSTGN(MXGTGT),         
+     1                POSTGU(MXGTGT),   SHLDAN(MXGTGT), SHLDIS(MXGTGT),         
+     2                SINANG(MXGTGT), TGTDUM(6,MXGTGT), TGTLEN(MXGTGT),         
+     3                TGTWID(MXGTGT),   VELTGE(MXGTGT), VELTGN(MXGTGT),         
+     4                VELTGU(MXGTGT),   IAGGMN(MXNSLT), IBMBMN(MXKSLT),         
+     5                IMSLMN(MXISLT),     ITGT(MXGTGT), ITGTYP(MXGTGT),         
+     6                ITMSSN(MXGTGT),           NBTGTS,   LIVE(MXGTGT),         
+     7                     LTGTUP(6)                                            

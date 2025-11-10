@@ -1,0 +1,11 @@
+#define APP_NAME	"Data Merge Subsystem"
+#define COMPANY	"Metric Systems"
+#define ADDRESS	"645 Anchors Street"
+#define CITY		"Fort Walton Beach, Florida"
+#define ZIPCODE	"32548"
+#define PHONE		"850-302-3300"
+#define WEBSITE	"www.metricsys.com"
+#define AUTHOR		"Stephen Frye"
+#define EMAIL		"sfrye@metricsys.com"
+#define APPKEYNAME	"DTDI"
+

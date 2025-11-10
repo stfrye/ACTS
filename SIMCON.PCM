@@ -1,0 +1,5 @@
+C     @(#)simcon.pcom   5.1  12/10/92  /range/tacts5/incl/s.simcon.pcom         
+	  INTEGER*4  ISLOT,  ITYPE,  JSLOT,  KSLOT,  NLOOPS,  NMSEC                   
+      LOGICAL*4 LMODE3, LXTERM                                                    
+      COMMON /SIMCON/  ISLOT,  ITYPE,  JSLOT,  KSLOT,  NLOOPS,  NMSEC,          
+     1                LMODE3, LXTERM                                            
